@@ -1,0 +1,73 @@
+ticket_id,opened_at,resolved_at,title,category_id,priority,status,technician_id,resolution_minutes,sla_minutes
+1,2026-05-01T16:15,2026-05-02T01:41,Browser issue,3,Low,Resolved,3,566,480
+2,2026-05-02T09:00,2026-05-02T09:48,VPN not connecting,2,High,Resolved,2,48,120
+3,2026-05-02T09:30,2026-05-02T15:40,Excel crashes,3,Medium,Resolved,2,370,240
+4,2026-05-03T16:00,2026-05-03T19:04,Windows update failed,3,High,Resolved,1,184,120
+5,2026-05-06T08:30,2026-05-06T15:34,No internet,2,Low,Resolved,4,424,480
+6,2026-05-07T09:00,2026-05-07T10:10,Docking station issue,4,High,Resolved,1,70,120
+7,2026-05-09T16:15,2026-05-09T17:57,Slow Wi-Fi,2,Critical,Resolved,2,102,60
+8,2026-05-11T14:30,2026-05-11T16:11,Windows update failed,3,High,Resolved,3,101,120
+9,2026-05-12T14:00,2026-05-12T23:57,Password reset,1,Low,Resolved,1,597,480
+10,2026-05-14T08:30,2026-05-14T13:21,Cannot send email,5,Medium,Resolved,2,291,240
+11,2026-05-14T14:15,,Slow Wi-Fi,2,Low,Open,2,,480
+12,2026-05-15T13:30,2026-05-15T21:09,VPN not connecting,2,Low,Resolved,1,459,480
+13,2026-05-16T11:15,2026-05-16T14:07,Shared folder access,1,Low,Resolved,2,172,480
+14,2026-05-16T12:30,2026-05-16T14:51,Docking station issue,4,Medium,Resolved,3,141,240
+15,2026-05-16T15:15,2026-05-16T16:42,Docking station issue,4,Critical,Resolved,4,87,60
+16,2026-05-18T12:00,2026-05-18T14:25,Account locked,1,Medium,Resolved,2,145,240
+17,2026-05-20T10:45,2026-05-20T17:00,Email sync issue,5,Medium,Resolved,4,375,240
+18,2026-05-22T09:30,2026-05-22T14:32,Outlook search broken,5,Low,Resolved,2,302,480
+19,2026-05-24T09:00,2026-05-24T12:11,Slow Wi-Fi,2,Low,Resolved,2,191,480
+20,2026-05-25T09:00,,Docking station issue,4,Medium,Open,4,,240
+21,2026-05-26T08:15,2026-05-26T10:44,VPN disconnects,2,Medium,Resolved,1,149,240
+22,2026-05-26T10:00,2026-05-26T11:43,Account locked,1,Critical,Resolved,1,103,60
+23,2026-05-28T14:00,2026-05-29T00:38,Slow Wi-Fi,2,Low,Resolved,4,638,480
+24,2026-05-28T15:30,2026-05-28T17:18,Browser issue,3,Medium,Resolved,4,108,240
+25,2026-05-29T11:45,2026-05-29T14:06,Application error,3,High,Resolved,2,141,120
+26,2026-05-30T09:45,2026-05-30T12:55,Browser issue,3,Medium,Resolved,3,190,240
+27,2026-06-03T10:30,2026-06-03T14:36,Account locked,1,Medium,Resolved,2,246,240
+28,2026-06-05T16:45,2026-06-05T19:49,No internet,2,Medium,Resolved,3,184,240
+29,2026-06-08T16:00,,Outlook search broken,5,Critical,In Progress,1,,60
+30,2026-06-12T08:00,2026-06-12T12:22,Windows update failed,3,Medium,Resolved,3,262,240
+31,2026-06-14T13:45,2026-06-14T18:41,Email sync issue,5,Medium,Resolved,2,296,240
+32,2026-06-15T13:30,2026-06-15T16:21,Application permissions,1,Medium,Resolved,4,171,240
+33,2026-06-16T08:30,2026-06-16T11:24,VPN disconnects,2,High,Resolved,3,174,120
+34,2026-06-17T09:30,2026-06-17T11:06,Application permissions,1,High,Resolved,1,96,120
+35,2026-06-21T12:00,2026-06-21T23:56,No internet,2,Low,Resolved,4,716,480
+36,2026-06-21T13:30,2026-06-21T19:07,Shared folder access,1,Medium,Resolved,4,337,240
+37,2026-06-22T10:15,2026-06-22T13:15,VPN disconnects,2,High,Resolved,1,180,120
+38,2026-06-22T11:30,,VPN not connecting,2,Medium,Open,1,,240
+39,2026-06-22T13:45,2026-06-23T00:14,Laptop very slow,4,Low,Resolved,4,629,480
+40,2026-06-23T16:15,2026-06-23T19:19,Printer unavailable,4,Medium,Resolved,4,184,240
+41,2026-06-24T11:15,2026-06-24T12:24,Browser issue,3,Critical,Resolved,3,69,60
+42,2026-06-24T13:30,2026-06-24T14:26,VPN disconnects,2,Critical,Resolved,3,56,60
+43,2026-06-27T10:45,2026-06-27T16:27,No internet,2,Medium,Resolved,1,342,240
+44,2026-06-28T10:30,2026-06-28T12:16,VPN disconnects,2,High,Resolved,3,106,120
+45,2026-06-28T10:45,2026-06-28T16:16,No internet,2,Medium,Resolved,4,331,240
+46,2026-06-28T12:45,2026-06-28T16:08,Cannot send email,5,Low,Resolved,3,203,480
+47,2026-07-02T11:15,,Cannot send email,5,Low,Open,4,,480
+48,2026-07-04T11:15,2026-07-04T15:05,Windows update failed,3,Medium,Resolved,1,230,240
+49,2026-07-04T14:45,,Slow Wi-Fi,2,Medium,Open,2,,240
+50,2026-07-09T08:30,2026-07-09T12:26,Password reset,1,Medium,Resolved,2,236,240
+51,2026-07-09T09:15,2026-07-09T10:58,VPN disconnects,2,Medium,Resolved,2,103,240
+52,2026-07-10T09:00,2026-07-10T10:06,Email sync issue,5,Critical,Resolved,2,66,60
+53,2026-07-13T11:45,,Monitor not detected,4,Low,Open,1,,480
+54,2026-07-14T13:45,2026-07-14T16:50,Monitor not detected,4,High,Resolved,4,185,120
+55,2026-07-14T14:30,2026-07-14T20:12,VPN disconnects,2,Medium,Resolved,1,342,240
+56,2026-07-15T08:00,2026-07-15T09:38,Printer unavailable,4,High,Resolved,2,98,120
+57,2026-07-15T12:30,2026-07-15T16:13,VPN not connecting,2,Medium,Resolved,4,223,240
+58,2026-07-18T14:30,2026-07-18T16:05,Application permissions,1,High,Resolved,2,95,120
+59,2026-07-20T11:00,2026-07-20T12:46,Excel crashes,3,High,Resolved,1,106,120
+60,2026-07-20T13:15,,Password reset,1,High,In Progress,3,,120
+61,2026-07-21T09:00,2026-07-21T20:43,Windows update failed,3,Low,Resolved,1,703,480
+62,2026-07-21T12:45,,Excel crashes,3,Low,Open,4,,480
+63,2026-07-21T16:15,,Excel crashes,3,Low,Open,1,,480
+64,2026-07-25T12:00,2026-07-25T15:17,Mailbox full,5,Medium,Resolved,2,197,240
+65,2026-07-25T12:45,2026-07-25T17:40,Excel crashes,3,Low,Resolved,1,295,480
+66,2026-07-25T14:15,2026-07-25T16:42,Outlook search broken,5,Medium,Resolved,1,147,240
+67,2026-07-26T14:15,,Printer unavailable,4,Critical,Open,1,,60
+68,2026-07-29T08:45,2026-07-29T10:25,Laptop very slow,4,Critical,Resolved,3,100,60
+69,2026-07-29T12:30,,VPN not connecting,2,High,In Progress,2,,120
+70,2026-07-29T16:45,2026-07-29T18:56,Slow Wi-Fi,2,Medium,Resolved,1,131,240
+71,2026-07-30T08:15,2026-07-30T09:38,Password reset,1,High,Resolved,1,83,120
+72,2026-08-01T12:15,,Email sync issue,5,High,Open,3,,120
